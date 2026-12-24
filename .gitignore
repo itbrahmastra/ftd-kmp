@@ -1,0 +1,34 @@
+*.iml
+.gradle
+/local.properties
+/.idea
+.DS_Store
+/build
+*/build
+.kotlin
+.gradle-bootstrap
+
+# Android Studio / IntelliJ IDEA
+.idea/
+*.iws
+out/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Xcode
+.build/
+*.mode1v3
+*.mode2v3
+*.moved-aside
+*.pbxuser
+*.perspectivev3
+*.xcuserstate
+project.xcworkspace/
+xcuserdata/
+DerivedData/
+*.hmap
+*.ipa
+*.dSYM.zip
+*.dSYM
