@@ -17,10 +17,16 @@ This project converts **FTD v2 (Media Downloader & Converter)** from Python (`cu
 ## Building
 
 ### Android
-Open `/ftd-kmp` in Android Studio Ladybug+ and run the `androidApp` configuration, or build via Gradle:
+You can use the automated build and install script, which resolves compatible JDK/SDK environments, builds the debug APK, and automatically installs & launches it on a connected device/emulator via ADB:
+```bash
+./build_and_install_android.sh
+```
+
+Alternatively, build directly via Gradle:
 ```bash
 ./gradlew :androidApp:assembleDebug
 ```
+Or open `/ftd-kmp` in Android Studio Ladybug+ and run the `androidApp` configuration.
 
 ### Apple iOS
 1. Build the shared `ComposeApp.framework` via Gradle (`./gradlew :composeApp:linkDebugFrameworkIosSimulatorArm64`).
